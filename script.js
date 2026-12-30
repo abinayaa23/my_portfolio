@@ -1,5 +1,16 @@
-console.log("Welcome to Abinaya's Portfolio!");
+const menuBtn = document.getElementById("menuBtn");
+const nav = document.getElementById("nav");
 
-function showMessage() {
-    alert("Thank you for visiting my portfolio!");
-}
+menuBtn.addEventListener("click", function () {
+    nav.classList.toggle("active");
+});
+
+const navLinks = document.querySelectorAll("nav a");
+
+navLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+        nav.classList.remove("active");
+    });
+});
+
+console.log("Welcome to Abinaya's Portfolio!");
